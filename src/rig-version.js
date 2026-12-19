@@ -1,6 +1,7 @@
 // The rig release this action installs when `version` is empty or
 // "latest-known". A new rig release reaches consumers only through an action
 // release, never through a run-time lookup. Generated: npm run pin-rig.
+// renovate: datasource=github-releases depName=brutasse/rig
 export const defaultRigVersion = 'v0.6.1';
 
 // Per-asset digests of that release. installRig verifies the default install
